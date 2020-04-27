@@ -5,3 +5,4 @@ What's this rust thing then?
 - [ ] https://www.youtube.com/channel/UC_iD0xppBwwsrM9DegC5cQQ
 - [ ] https://rust-lang-nursery.github.io/rust-cookbook/
 - [ ] https://www.programming-idioms.org/cheatsheet/Rust
+- [ ] https://doc.rust-lang.org/stable/book/
