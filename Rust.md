@@ -1,0 +1,7 @@
+What's this rust thing then?
+
+- [ ] https://coursesity.com/course-detail/introduction-to-rust-with-brooks-builds---build-a-cli-todo-app
+- [ ] https://stevedonovan.github.io/rust-gentle-intro/
+- [ ] https://www.youtube.com/channel/UC_iD0xppBwwsrM9DegC5cQQ
+- [ ] https://rust-lang-nursery.github.io/rust-cookbook/
+- [ ] https://www.programming-idioms.org/cheatsheet/Rust
