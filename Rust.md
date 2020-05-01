@@ -9,3 +9,5 @@ What's this rust thing then?
 - [ ] http://xion.io/post/code/rust-iter-patterns.html
 - [ ] https://www.programming-idioms.org/cheatsheet/Rust
 - [ ] https://doc.rust-lang.org/stable/book/
+
+- https://rust-lang.github.io/api-guidelines/
