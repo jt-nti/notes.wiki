@@ -8,6 +8,9 @@ What's this rust thing then?
 - [ ] https://rust-lang-nursery.github.io/rust-cookbook/
 - [ ] http://xion.io/post/code/rust-iter-patterns.html
 - [ ] https://www.programming-idioms.org/cheatsheet/Rust
-- [ ] https://doc.rust-lang.org/stable/book/
 
+More Rust
+
+- https://doc.rust-lang.org/stable/book/
 - https://rust-lang.github.io/api-guidelines/
+- https://rustwasm.github.io/docs/book/
