@@ -13,4 +13,5 @@ More Rust
 
 - https://doc.rust-lang.org/stable/book/
 - https://rust-lang.github.io/api-guidelines/
-- https://rustwasm.github.io/docs/book/
+- https://rustwasm.github.io/
+  - https://rustwasm.github.io/docs/book/
