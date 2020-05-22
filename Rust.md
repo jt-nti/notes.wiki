@@ -9,9 +9,13 @@ What's this rust thing then?
 - [ ] http://xion.io/post/code/rust-iter-patterns.html
 - [ ] https://www.programming-idioms.org/cheatsheet/Rust
 
-More Rust
+Sounds good?
 
 - https://doc.rust-lang.org/stable/book/
 - https://rust-lang.github.io/api-guidelines/
 - https://rustwasm.github.io/
   - https://rustwasm.github.io/docs/book/
+
+More Rust
+
+- https://medium.com/@jreem/advanced-rust-using-traits-for-argument-overloading-c6a6c8ba2e17
