@@ -19,3 +19,5 @@ Sounds good?
 More Rust
 
 - https://medium.com/@jreem/advanced-rust-using-traits-for-argument-overloading-c6a6c8ba2e17
+- https://github.com/lpxxn/rust-design-pattern
+- https://github.com/rust-unofficial/patterns
