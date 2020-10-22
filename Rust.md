@@ -8,6 +8,7 @@ What's this rust thing then?
 - [ ] https://rust-lang-nursery.github.io/rust-cookbook/
 - [ ] http://xion.io/post/code/rust-iter-patterns.html
 - [ ] https://www.programming-idioms.org/cheatsheet/Rust
+- [ ] https://github.com/Dhghomon/easy_rust
 
 Sounds good?
 
