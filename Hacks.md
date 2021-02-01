@@ -35,3 +35,36 @@ docker run --name microfab --rm -v ${PWD}/fabric-unstable:/opt/fabric -p 8080:80
 Fail! Doesn't work. Permissions problem.
 
 Plan B: new Dockerfile.
+
+
+```
+export MICROFAB_CONFIG='{
+    "ordering_organization": {
+        "name": "Orderer"
+    },
+    "endorsing_organizations":[
+        {
+            "name": "Org1"
+        },
+        {
+            "name": "Org2"
+        },
+        {
+            "name": "Org3"
+        }
+    ],
+    "channels":[
+        {
+            "name": "mychannel",
+            "endorsing_organizations":[
+                "Org1",
+                "Org2",
+                "Org3"
+            ]
+        }
+    ],
+    "capability_level":"V2_0"
+}'
+```
+
+
