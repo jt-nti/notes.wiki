@@ -24,6 +24,13 @@ Edit `core.yaml` if required, e.g. add
 peer:
     gateway:
         enabled: true
+# ...
+
+ledger:
+  # ...
+  snapshots:
+    # Path on the file system where peer will store ledger snapshots
+    rootDir: /opt/microfab/data/snapshots
 ```
 
 Set the `MICROFAB_CONFIG` environment variable and start microfab with...
@@ -32,10 +39,7 @@ Set the `MICROFAB_CONFIG` environment variable and start microfab with...
 docker run --name microfab --rm -v ${PWD}/fabric-unstable:/opt/fabric -p 8080:8080 -e MICROFAB_CONFIG ibmcom/ibp-microfab
 ```
 
-Fail! Doesn't work. Permissions problem.
-
-Plan B: new Dockerfile.
-
+Or for moar orgs...
 
 ```
 export MICROFAB_CONFIG='{
