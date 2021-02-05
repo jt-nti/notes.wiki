@@ -6,19 +6,17 @@
 docker run --name microfab --rm -v ${PWD}:/local:ro -p 8080:8080 -e MICROFAB_CONFIG ibmcom/ibp-microfab
 ```
 
-sampleorg.env file:
+Create admin msp folder (inside home directory of microfab container- docker command tbc!)
 
 ```
-CORE_PEER_LOCALMSPID=SampleOrgMSP
-CORE_PEER_MSPCONFIGPATH=/opt/microfab/data/peer-sampleorg/msp
-CORE_PEER_ADDRESS=sampleorgpeer-api.127-0-0-1.nip.io:8080
+mkdir -p msp/admincerts msp/cacerts msp/keystore msp/signcerts && curl -s http://console.127-0-0-1.nip.io:8080/ak/api/v1/components | jq -c -r '.[] | select(.id | contains("sampleorgadmin")) | .cert, .ca, .private_key' | split -a 1 -l 1 && find . -type f -name "x[abc]" -exec sh -c "base64 -d {} > {}.out" \; && mv xa.out msp/admincerts/sampleorgadmin.pem && mv xb.out msp/cacerts/ca.pem && mv xc.out msp/keystore/cert_sk && cp msp/admincerts/sampleorgadmin.pem msp/signcerts/sampleorgadmin.pem && rm x[abc]
 ```
 
 sampleorgadmin.env file:
 
 ```
-CORE_PEER_LOCALMSPID=SampleOrgMSP???
-CORE_PEER_MSPCONFIGPATH=/opt/microfab/data/???
+CORE_PEER_LOCALMSPID=SampleOrgMSP
+CORE_PEER_MSPCONFIGPATH=/home/ibp-user/msp
 CORE_PEER_ADDRESS=sampleorgpeer-api.127-0-0-1.nip.io:8080
 ```
 
@@ -34,11 +32,6 @@ Install chaincode:
 docker exec -it --env-file sampleorgadmin.env microfab /opt/fabric/bin/peer lifecycle chaincode install /local/fabcarcc.tgz
 ```
 
-Oh... without admin...
-
-```
-Error: chaincode install failed with status: 500 - Failed to authorize invocation due to failed ACL check: Failed verifying that proposal's creator satisfies local MSP principal during channelless check policy with policy [Admins]: [The identity is not an admin under this MSP [SampleOrgMSP]: The identity does not contain OU [ADMIN], MSP: [SampleOrgMSP]]
-```
 
 ## Unstable fabric
 
