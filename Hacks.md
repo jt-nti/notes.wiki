@@ -14,6 +14,14 @@ CORE_PEER_MSPCONFIGPATH=/opt/microfab/data/peer-sampleorg/msp
 CORE_PEER_ADDRESS=sampleorgpeer-api.127-0-0-1.nip.io:8080
 ```
 
+sampleorgadmin.env file:
+
+```
+CORE_PEER_LOCALMSPID=SampleOrgMSP???
+CORE_PEER_MSPCONFIGPATH=/opt/microfab/data/???
+CORE_PEER_ADDRESS=sampleorgpeer-api.127-0-0-1.nip.io:8080
+```
+
 List channels:
 
 ```
@@ -23,10 +31,10 @@ docker exec -it --env-file sampleorg.env microfab /opt/fabric/bin/peer channel l
 Install chaincode:
 
 ```
-docker exec -it --env-file sampleorg.env microfab /opt/fabric/bin/peer lifecycle chaincode install /local/fabcarcc.tgz
+docker exec -it --env-file sampleorgadmin.env microfab /opt/fabric/bin/peer lifecycle chaincode install /local/fabcarcc.tgz
 ```
 
-Oh...
+Oh... without admin...
 
 ```
 Error: chaincode install failed with status: 500 - Failed to authorize invocation due to failed ACL check: Failed verifying that proposal's creator satisfies local MSP principal during channelless check policy with policy [Admins]: [The identity is not an admin under this MSP [SampleOrgMSP]: The identity does not contain OU [ADMIN], MSP: [SampleOrgMSP]]
