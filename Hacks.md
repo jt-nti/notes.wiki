@@ -13,7 +13,7 @@ mkdir -p msp/admincerts msp/cacerts msp/keystore msp/signcerts && curl -s http:/
 ```
 
 ```
-docker exec -it microfab /bin/sh -c 'mkdir -p msp/admincerts msp/cacerts msp/keystore msp/signcerts && curl -s http://console.127-0-0-1.nip.io:8080/ak/api/v1/components | jq -c -r '.[] | select(.id | contains("sampleorgadmin")) | .cert, .ca, .private_key' | split -a 1 -l 1 && find . -type f -name "x[abc]" -exec sh -c "base64 -d {} > {}.out" \; && mv xa.out msp/admincerts/sampleorgadmin.pem && mv xb.out msp/cacerts/ca.pem && mv xc.out msp/keystore/cert_sk && cp msp/admincerts/sampleorgadmin.pem msp/signcerts/sampleorgadmin.pem && rm x[abc]'
+docker exec -it -w /home/ibp-user /microfab /bin/sh -c 'mkdir -p msp/admincerts msp/cacerts msp/keystore msp/signcerts && curl -s http://console.127-0-0-1.nip.io:8080/ak/api/v1/components | jq -c -r ".[] | select(.id | contains(\"sampleorgadmin\")) | .cert, .ca, .private_key" | split -a 1 -l 1 && find . -type f -name "x[abc]" -exec sh -c "base64 -d {} > {}.out" \; && mv xa.out msp/admincerts/sampleorgadmin.pem && mv xb.out msp/cacerts/ca.pem && mv xc.out msp/keystore/cert_sk && cp msp/admincerts/sampleorgadmin.pem msp/signcerts/sampleorgadmin.pem && rm x[abc]'
 ```
 
 sampleorgadmin.env file:
