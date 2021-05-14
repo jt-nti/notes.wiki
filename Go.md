@@ -24,3 +24,6 @@ https://onsi.github.io/ginkgo/
 - channels
 - pointers
 - functions
+
+
+https://sagikazarmark.hu/blog/functional-options-on-steroids/
