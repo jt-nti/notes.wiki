@@ -18,11 +18,12 @@ docker system prune
 docker image build -t <name> .
 
 docker image ls
-
-
-
-
 ```
 
+Copy a file...
+
+```
+docker cp $(docker create --rm <name>):<src> ./<dest>
+```
 
 play-with-docker.com
