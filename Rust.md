@@ -26,3 +26,7 @@ More Rust
 Error handling
 
 - https://blog.burntsushi.net/rust-error-handling/
+
+Misc
+
+- https://rust-unofficial.github.io/too-many-lists/
