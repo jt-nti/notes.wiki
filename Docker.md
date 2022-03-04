@@ -20,6 +20,12 @@ docker image build -t <name> .
 docker image ls
 ```
 
+Explore container...
+
+```
+docker exec -it <container> /bin/sh
+```
+
 Copy a file...
 
 ```
