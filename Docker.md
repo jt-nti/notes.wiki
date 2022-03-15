@@ -20,7 +20,13 @@ docker image build -t <name> .
 docker image ls
 ```
 
-Explore container...
+Explore an image...
+
+```
+docker run -it --rm --entrypoint /bin/sh <image>
+```
+
+Explore a container...
 
 ```
 docker exec -it <container> /bin/sh
