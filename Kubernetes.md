@@ -8,7 +8,7 @@ cat <<EOF | kubectl apply -f -
 apiVersion: v1
 kind: Pod
 metadata:
-  name: cc-org1msp-org1-peer1conga-nft-contract-56c554c330cf883d7f0cf21
+  name: cc-org1msp-org1-peer1.org1.example.comconga-nft-contract-56c554
   namespace: test-network
 spec:
   containers:
