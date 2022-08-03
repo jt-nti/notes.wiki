@@ -1,5 +1,5 @@
 
-
+```shell
 export K8S_CONTRACT_NAME=java-contract
 export K8S_CONTRACT_NAME=node-contract
 export K8S_CONTRACT_NAME=go-contract
@@ -43,3 +43,4 @@ network chaincode query ${K8S_CONTRACT_NAME} '{"Args":["org.hyperledger.fabric:G
 network chaincode invoke ${K8S_CONTRACT_NAME} '{"Args":["PutValue","007","bond"]}'
 
 network chaincode query ${K8S_CONTRACT_NAME} '{"Args":["GetValue","007"]}'
+```
