@@ -38,4 +38,10 @@ Copy a file...
 docker cp $(docker create --rm <name>):<src> ./<dest>
 ```
 
+nginx...
+
+```
+docker run -it --rm -d -p 8080:80 --name web nginx
+```
+
 play-with-docker.com
