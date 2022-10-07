@@ -13,3 +13,18 @@ arch -x86_64 zsh
 
 x86 VM using Lima?
 Vagrant provider?
+
+[Multipass times out](https://github.com/canonical/multipass/issues/2624)
+
+[Linux VMs on an M1-based Mac with VScode and UTM](https://medium.com/@lizrice/linux-vms-on-an-m1-based-mac-with-vscode-and-utm-d73e7cb06133)
+
+
+[Provisions a Ubuntu 20.04 VM in QEMU on Mac OSX using Cloud-Init](https://gist.github.com/relyt0925/c761f5b5b3ce5363650ab6444bf7d159)
+
+[Cloud Init ISO](https://github.com/frederickding/Cloud-Init-ISO)
+
+```
+hdiutil makehybrid -o init.iso -hfs -joliet -iso -default-volume-name cidata <path to meta-data and user-data>
+```
+
+[Fabric cloud config](https://github.com/hyperledgendary/full-stack-asset-transfer-guide/blob/main/infrastructure/multipass-cloud-config.yaml)
