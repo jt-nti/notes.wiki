@@ -9,6 +9,7 @@ What's this rust thing then?
 - [ ] http://xion.io/post/code/rust-iter-patterns.html
 - [ ] https://www.programming-idioms.org/cheatsheet/Rust
 - [ ] https://github.com/Dhghomon/easy_rust
+- [ ] https://github.com/sunface/rust-by-practice
 
 Sounds good?
 
