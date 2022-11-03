@@ -45,3 +45,12 @@ docker run -it --rm -d -p 8080:80 --name web nginx
 ```
 
 play-with-docker.com
+
+
+Copying a file from an image without starting a container, e.g. when the image is for another architecture...
+
+```
+docker create --name fab ibmcom/ibp-microfab
+docker cp fab:/opt/microfab/bin/microfabd microfabd
+docker rm fab
+```
